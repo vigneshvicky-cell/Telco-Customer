@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000/predict";
+const API_URL = "https://telco-customer.onrender.com/predict";
 const yn = ["No", "Yes"];
 const inet = ["No internet service", "No", "Yes"];
 
